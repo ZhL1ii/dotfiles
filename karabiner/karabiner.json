@@ -479,6 +479,15 @@
                             "to": [{ "key_code": "left_control" }]
                         }
                     ]
+                },
+                {
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "is_pointing_device": true,
+                        "product_id": 58503,
+                        "vendor_id": 13357
+                    },
+                    "ignore": false
                 }
             ],
             "name": "Default profile",

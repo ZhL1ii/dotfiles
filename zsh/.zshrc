@@ -30,3 +30,9 @@ esac
 source "$ZSH_CONFIG_DIR/common.zsh"
 
 unset ZSH_CONFIG_DIR
+
+export PATH="$HOME/.local/bin:$PATH"
+
+# bun completions
+[ -s "/Users/chie/.bun/_bun" ] && source "/Users/chie/.bun/_bun"
+export PATH="$HOME/.bun/bin:$PATH"
