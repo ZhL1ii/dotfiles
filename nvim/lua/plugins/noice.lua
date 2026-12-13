@@ -3,6 +3,17 @@ return {
     "folke/noice.nvim",
     opts_extend = { "routes" },
     opts = {
+      presets = {
+        lsp_doc_border = true,
+      },
+      lsp = {
+        signature = {
+          enabled = false,
+        },
+        hover = {
+          enabled = true,
+        },
+      },
       routes = {
         {
           filter = {

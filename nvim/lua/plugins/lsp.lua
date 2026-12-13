@@ -7,6 +7,21 @@ return {
       },
 
       servers = {
+        ["*"] = {
+          keys = {
+            {
+              "K",
+              function()
+                vim.lsp.buf.hover({
+                  border = "rounded",
+                  max_height = 30,
+                  max_width = 80,
+                })
+              end,
+              desc = "Hover Documentation",
+            },
+          },
+        },
         gopls = {
           settings = {
             gopls = {
@@ -15,6 +30,11 @@ return {
                 ST1020 = false,
                 ST1021 = false,
                 ST1022 = false,
+              },
+              ui = {
+                completion = {
+                  usePlaceholders = false,
+                },
               },
             },
           },

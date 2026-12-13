@@ -5,3 +5,10 @@
 vim.keymap.set("n", "<leader>fs", "<cmd>write<cr>", {
   desc = "Save File",
 })
+
+vim.keymap.set("n", "<Esc>", function()
+  local ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+
+  vim.cmd("nohlsearch")
+end, { desc = "Clear multicursors and search highlight" })
