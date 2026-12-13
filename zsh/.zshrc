@@ -30,3 +30,8 @@ esac
 source "$ZSH_CONFIG_DIR/common.zsh"
 
 unset ZSH_CONFIG_DIR
+
+# RISC-V toolchain
+export RISCV_TOOLS="$HOME/riscv-tools-priv1.7/riscv-tools-mini"
+export PATH="$RISCV_TOOLS/bin:$PATH"
+export LD_LIBRARY_PATH="$RISCV_TOOLS/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
