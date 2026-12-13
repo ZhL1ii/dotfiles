@@ -99,6 +99,8 @@ float_app "karabiner-event-viewer" "^(Karabiner-EventViewer|Karabiner EventViewe
 float_app "linear-mouse" "^LinearMouse$"
 float_app "clash-verge" "^(Clash Verge|Clash Verge Rev)$"
 float_app "easydict" "^(Easydict|EasyDict)$"
+float_app "archive" "^归档实用工具$"
+float_app "uu-remote" "^UU远程$"
 
 # Communication
 float_app "wechat" "^(WeChat|微信)$"
